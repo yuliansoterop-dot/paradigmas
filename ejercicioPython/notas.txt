@@ -1,0 +1,3 @@
+Este es un archivo de notas.
+Contiene varias líneas de ejemplo.
+Aquí se escriben cosas importantes.
